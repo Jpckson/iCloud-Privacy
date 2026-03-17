@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "iCloud Privacy",
+  "version": "1.0",
+  "description": "Hides iCloud Photo Locations and Email",
+  "content_scripts": [
+    {
+      "matches": ["https://www.icloud.com/*"],
+      "css": ["hide.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
