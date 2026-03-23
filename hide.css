@@ -1,2 +1,6 @@
+/* Photos */
 .GridHeader-bottomRow { visibility: hidden !important; }
+.Typography-toolbarSubtitle { visibility: hidden !important;}
+
+/* Email & Home */
 .email { visibility: hidden !important; }
